@@ -13,10 +13,17 @@ if [ -n "${DISPLAY:-}" ]; then
   fi
 fi
 
+# Datasets (e.g. EuRoC) live on the external drive; mounted read-only at /datasets if present.
+DATASETS=${DATASETS:-"/media/$USER/TOSHIBA EXT/datasets"}
+data=()
+if [ -d "$DATASETS" ]; then
+  data=(-v "$DATASETS:/datasets:ro")
+fi
+
 docker rm -f ros-drone >/dev/null 2>&1 || true
 docker run -d --name ros-drone --init --hostname "$(hostname)" \
   --gpus all -e NVIDIA_DRIVER_CAPABILITIES=all --shm-size=512m \
   "${gui[@]}" \
-  -v "$root/ws:/ws" -v "$root/scripts:/scripts:ro" \
+  -v "$root/ws:/ws" -v "$root/scripts:/scripts:ro" "${data[@]}" \
   ros-drone:dev sleep infinity >/dev/null
 echo "Container 'ros-drone' is running. Open a shell with: docker exec -it ros-drone bash"

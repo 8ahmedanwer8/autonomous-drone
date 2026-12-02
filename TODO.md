@@ -21,6 +21,13 @@
   - [ ] Harder worlds: dead ends, narrow gaps (current failures)
   - [x] Demo video and GIF (docs/demo.mp4, docs/demo.gif)
 - [ ] 5. VIO: estimate position from cameras + IMU, test on the EuRoC dataset
+  - [x] evo in the image, datasets mounted at /datasets, EuRoC reader, scoring script (scripts/eval_vio.py)
+  - [x] IMU dead reckoning, verified on a synthetic flight (2 mm after 60 s clean; 137 m with realistic noise)
+  - [ ] Download EuRoC Vicon Room 1 to TOSHIBA EXT/datasets/euroc (browser only)
+  - [ ] Dead-reckoning baseline on real EuRoC data
+  - [ ] Stereo feature tracking (OpenCV KLT) with camera calibration
+  - [ ] MSCKF filter: IMU propagation + feature updates, error-state covariance
+  - [ ] Results on V1_01..03 (and Machine Hall), compare with published methods
 - [ ] 6. Stretch: exploration, behavior tree, YOLO, ORB-SLAM3 comparison
 
 Later: GoogleTest and CI.

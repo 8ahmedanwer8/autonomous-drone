@@ -58,4 +58,11 @@ USER ubuntu
 # PX4 runs Gazebo on the loopback address; the bridge has to use the same one.
 ENV GZ_IP=127.0.0.1
 
+# --- Phase 5: VIO. evo scores estimated trajectories against ground truth ---
+USER root
+RUN echo 'numpy==1.26.4' > /tmp/constraints.txt \
+ && PIP_CONSTRAINT=/tmp/constraints.txt pip install --break-system-packages --no-cache-dir evo \
+ && rm /tmp/constraints.txt
+USER ubuntu
+
 WORKDIR /ws
