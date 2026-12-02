@@ -1,0 +1,52 @@
+Visualization Manager:
+  Global Options:
+    Fixed Frame: map
+    Background Color: 40; 40; 40
+    Frame Rate: 15
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Map
+      Enabled: true
+      Topic:
+        Value: /mapping/display
+      Style: Boxes
+      Size (m): 0.2
+      Color Transformer: AxisColor
+      Axis: Z
+      Autocompute Value Bounds:
+        Value: false
+      Min Value: 0
+      Max Value: 5
+    - Class: rviz_default_plugins/Path
+      Name: Planned path
+      Enabled: true
+      Topic:
+        Value: /planning/path
+      Color: 255; 60; 200
+      Line Style: Billboards
+      Line Width: 0.08
+    - Class: rviz_default_plugins/TF
+      Name: Drone
+      Enabled: true
+      Marker Scale: 4
+      Show Names: false
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 34
+      Pitch: 0.75
+      Yaw: 3.14
+      Focal Point:
+        X: 18
+        Y: 0
+        Z: 0

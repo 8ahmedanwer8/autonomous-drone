@@ -1,0 +1,22 @@
+# colcon build output
+ws/build/
+ws/install/
+ws/log/
+
+# run outputs: flight logs, evaluation runs, saved maps, raw recordings
+ws/logs/
+ws/maps/
+media/
+
+# generated worlds (recreate with scripts/make_world.py); the course is kept so sim.sh works on a fresh clone
+ws/worlds/*
+!ws/worlds/course.sdf
+!ws/worlds/course.json
+
+# editor and Python caches
+.vscode/
+__pycache__/
+*.pyc
+
+# personal notes
+CONTROLS.md

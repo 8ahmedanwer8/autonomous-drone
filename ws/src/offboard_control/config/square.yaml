@@ -1,0 +1,11 @@
+waypoint_node:
+  ros__parameters:
+    # (north, east, altitude) in metres, relative to the start point
+    waypoints: [0.0, 0.0, 3.0,
+                5.0, 0.0, 3.0,
+                5.0, 5.0, 3.0,
+                0.0, 5.0, 3.0,
+                0.0, 0.0, 3.0]
+    acceptance_radius: 0.3   # m
+    max_settle_speed: 0.3    # m/s
+    hold_time: 1.0           # s
