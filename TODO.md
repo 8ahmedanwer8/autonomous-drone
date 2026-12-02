@@ -23,9 +23,9 @@
 - [ ] 5. VIO: estimate position from cameras + IMU, test on the EuRoC dataset
   - [x] evo in the image, datasets mounted at /datasets, EuRoC reader, scoring script (scripts/eval_vio.py)
   - [x] IMU dead reckoning, verified on a synthetic flight (2 mm after 60 s clean; 137 m with realistic noise)
-  - [ ] Download EuRoC Vicon Room 1 to TOSHIBA EXT/datasets/euroc (browser only)
-  - [ ] Dead-reckoning baseline on real EuRoC data
-  - [ ] Stereo feature tracking (OpenCV KLT) with camera calibration
+  - [x] EuRoC Vicon Room 1 (V1_01-03) unpacked on TOSHIBA EXT/datasets/euroc
+  - [x] Dead-reckoning baseline on V1_01: 0.15 m after 2 s, 1.6 m after 10 s, 37 m after 20 s, 2.4 km after 144 s
+  - [x] Stereo feature tracking (KLT + RANSAC + epipolar check): 150 features/frame, 83% stereo-matched, ~3 s tracks, 14 ms/frame
   - [ ] MSCKF filter: IMU propagation + feature updates, error-state covariance
   - [ ] Results on V1_01..03 (and Machine Hall), compare with published methods
 - [ ] 6. Stretch: exploration, behavior tree, YOLO, ORB-SLAM3 comparison
