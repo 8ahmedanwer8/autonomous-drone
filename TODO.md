@@ -29,7 +29,7 @@
   - [x] MSCKF filter: IMU propagation, stereo feature updates, null-space projection, chi-square gating
   - [x] Results on V1_01/02/03: ATE 0.16 / 0.075 / 0.089 m (IMU only: 1129 / 66 / 598 m); 38-47 ms per frame
   - [ ] Observability-constrained updates (heading), tuning, Machine Hall flights
-  - [ ] Write up VIO results (check published numbers before comparing)
+  - [x] VIO write-up (docs/VIO_RESULTS.md), demo video and GIF, results figure (no published comparison: numbers not verifiable)
 - [ ] 6. Stretch: exploration, behavior tree, YOLO, ORB-SLAM3 comparison
 
 Later: GoogleTest and CI.
