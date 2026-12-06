@@ -1,5 +1,16 @@
 # Autonomous Drone Navigation
 
+![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-22314E?logo=ros&logoColor=white)
+![PX4](https://img.shields.io/badge/PX4-v1.18-00AEEF)
+![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-F58113)
+![OctoMap](https://img.shields.io/badge/OctoMap-3D_Mapping-2E7D32)
+![Eigen](https://img.shields.io/badge/Eigen-Linear_Algebra-5C6BC0)
+![OpenCV](https://img.shields.io/badge/OpenCV-Vision-5C3EE8?logo=opencv&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![MCAP](https://img.shields.io/badge/MCAP-Flight_Logs-6E40C9)
+
 A drone that works out where it is from its cameras and IMU, maps an unknown space, and plans its
 own collision-free route to a goal. Stereo visual-inertial odometry (VIO) is evaluated on real
 flight data; mapping and planning fly a simulated quadrotor in ROS 2, PX4 and Gazebo. The VIO,
